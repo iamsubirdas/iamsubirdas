@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9FF&height=220&section=header&text=Subir%20Das&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20Builder%20%7C%20Entrepreneur%20%7C%20Electrical%20Engineering%20Student&descSize=18&descAlignY=60&animation=fadeIn" alt="Subir Das Banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Solutions+%F0%9F%A4%96;Founder+of+MyTaxCore+%F0%9F%92%BC;Exploring+AI+Agents+%26+Automation+%E2%9A%99%EF%B8%8F;Turning+Ideas+into+Real-World+Products+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Solutions;Founder+of+MyTaxCore;Exploring+AI+Agents+%26+Automation;Turning+Ideas+into+Real-World+Products" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -13,28 +13,32 @@
 ![Followers](https://img.shields.io/github/followers/iamsubirdas?style=for-the-badge&logo=github&color=8A2BE2&labelColor=0F2027)
 ![Stars](https://img.shields.io/github/stars/iamsubirdas?style=for-the-badge&logo=github&color=FF8C00&labelColor=0F2027)
 
+<br/>
+
+<a href="https://mytaxcore.web.app"><img src="https://img.shields.io/badge/MyTaxCore-Visit_Website-00C9FF?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0F2027" alt="MyTaxCore Website"/></a>
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm an aspiring entrepreneur and technology enthusiast passionate about building AI-powered solutions, digital products, and innovative businesses.
 
 | | |
 |---|---|
-| 🚀 **Building** | AI-powered projects and digital products |
-| 💼 **Founder** | [MyTaxCore](https://github.com/iamsubirdas) — tax and business compliance solutions |
-| 🤖 **Exploring** | AI Agents, automation, and software development |
-| 🎓 **Studying** | Electrical Engineering, while sharpening my technical skills |
-| 📈 **Interested in** | Entrepreneurship, business development, and emerging technologies |
-| 🤝 **Open to** | Collaborating on meaningful projects |
+| **Building** | AI-powered projects and digital products |
+| **Founder** | [MyTaxCore](https://mytaxcore.web.app) — tax and business compliance solutions |
+| **Exploring** | AI Agents, automation, and software development |
+| **Studying** | Electrical Engineering, while sharpening my technical skills |
+| **Interested in** | Entrepreneurship, business development, and emerging technologies |
+| **Open to** | Collaborating on meaningful projects |
 
-> 💬 **Ask me about:** AI Agents • Automation • MyTaxCore • Technology • Entrepreneurship
+> **Ask me about:** AI Agents | Automation | MyTaxCore | Technology | Entrepreneurship
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://bsky.app/profile/iamsubirdas"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky"/></a>
@@ -54,9 +58,9 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 💻 Languages & Development
+### Languages & Development
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
@@ -64,7 +68,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
 </p>
 
-### 🧩 Frameworks & Libraries
+### Frameworks & Libraries
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
@@ -73,7 +77,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
   <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=ant-design&logoColor=white" alt="Ant Design"/>
 </p>
 
-### ☁️ Cloud, Database & Automation
+### Cloud, Database & Automation
 
 <p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900" alt="AWS"/>
@@ -85,7 +89,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
   <img src="https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
 </p>
 
-### 🎨 Tools & Design
+### Tools & Design
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
@@ -98,7 +102,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -111,7 +115,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
 
 ---
 
-## 🏆 GitHub Trophies
+## GitHub Trophies
 
 <div align="center">
 
@@ -121,7 +125,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
 
 ---
 
-## 💡 Developer Quote
+## Developer Quote
 
 <div align="center">
 
@@ -131,7 +135,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
 
 ---
 
-## 🔥 Top Contributed Repositories
+## Top Contributed Repositories
 
 <div align="center">
 
@@ -143,7 +147,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
 
 <div align="center">
 
-### ✨ *Turning ideas into real-world solutions.* ✨
+### *Turning ideas into real-world solutions.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:2C5364,100:0F2027&height=120&section=footer" alt="Footer" />
 
