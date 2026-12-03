@@ -16,6 +16,7 @@
 <br/>
 
 <a href="https://mytaxcore.web.app"><img src="https://img.shields.io/badge/MyTaxCore-Visit_Website-00C9FF?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0F2027" alt="MyTaxCore Website"/></a>
+<a href="https://iamsubirdas.github.io/subirportfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_Website-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F2027" alt="Portfolio Website"/></a>
 
 </div>
 
@@ -29,6 +30,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
 |---|---|
 | **Building** | AI-powered projects and digital products |
 | **Founder** | [MyTaxCore](https://mytaxcore.web.app) — tax and business compliance solutions |
+| **Website** | [Portfolio and MyTaxCore resources](https://iamsubirdas.github.io/subirportfolio/) — my work, projects, and tax and compliance data |
 | **Exploring** | AI Agents, automation, and software development |
 | **Studying** | Electrical Engineering, while sharpening my technical skills |
 | **Interested in** | Entrepreneurship, business development, and emerging technologies |
