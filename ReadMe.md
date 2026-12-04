@@ -1,7 +1,7 @@
 <!-- ===================== HEADER BANNER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9FF&height=220&section=header&text=SUBIR&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20Builder%20%7C%20Entrepreneur%20%7C%20Electrical%20Engineering%20Student&descSize=18&descAlignY=60&animation=fadeIn" alt="Subir Das Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9FF&height=220&section=header&text=Subir%20Das&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20Builder%20%7C%20Entrepreneur%20%7C%20Electrical%20Engineering%20Student&descSize=18&descAlignY=60&animation=fadeIn" alt="Subir Das Banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Solutions;Founder+of+MyTaxCore;Exploring+AI+Agents+%26+Automation;Turning+Ideas+into+Real-World+Products" alt="Typing SVG" />
@@ -17,6 +17,7 @@
 
 <a href="https://mytaxcore.web.app"><img src="https://img.shields.io/badge/MyTaxCore-Visit_Website-00C9FF?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0F2027" alt="MyTaxCore Website"/></a>
 <a href="https://iamsubirdas.github.io/subirportfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_Website-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F2027" alt="Portfolio Website"/></a>
+<a href="https://iamsubirdas.github.io/taxmaster-academy/"><img src="https://img.shields.io/badge/TaxMaster_Academy-Visit_Website-FF8C00?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F2027" alt="TaxMaster Academy"/></a>
 
 </div>
 
@@ -31,6 +32,7 @@ I'm an aspiring entrepreneur and technology enthusiast passionate about building
 | **Building** | AI-powered projects and digital products |
 | **Founder** | [MyTaxCore](https://mytaxcore.web.app) — tax and business compliance solutions |
 | **Website** | [Portfolio and MyTaxCore resources](https://iamsubirdas.github.io/subirportfolio/) — my work, projects, and tax and compliance data |
+| **Academy** | [TaxMaster Academy](https://iamsubirdas.github.io/taxmaster-academy/) |
 | **Exploring** | AI Agents, automation, and software development |
 | **Studying** | Electrical Engineering, while sharpening my technical skills |
 | **Interested in** | Entrepreneurship, business development, and emerging technologies |
