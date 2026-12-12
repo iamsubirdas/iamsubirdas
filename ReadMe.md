@@ -1,7 +1,7 @@
 <!-- ===================== HEADER BANNER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9FF&height=220&section=header&text=Subir%20Das&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20Builder%20%7C%20Entrepreneur%20%7C%20Electrical%20Engineering%20Student&descSize=18&descAlignY=60&animation=fadeIn" alt="Subir Das Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9FF&height=220&section=header&text=SUBIR&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20Builder%20%7C%20Entrepreneur%20%7C%20Electrical%20Engineering%20Student&descSize=18&descAlignY=60&animation=fadeIn" alt="Subir Das Banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Solutions;Founder+of+MyTaxCore;Exploring+AI+Agents+%26+Automation;Turning+Ideas+into+Real-World+Products" alt="Typing SVG" />
